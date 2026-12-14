@@ -49,7 +49,7 @@ RUN composer dump-autoload --no-dev --optimize --no-scripts
 # ---------------------------------------------------------------- assets ---
 # The Vite build. Node only exists in this stage; the image ships the built
 # files in public/build.
-FROM node:24-trixie-slim@sha256:83079001d4ca6bf276035aa1c7b819b9542fc87a858a4fdc52ccc014bbf92143 AS assets
+FROM node:24-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7 AS assets
 
 WORKDIR /app
 COPY package.json package-lock.json ./
