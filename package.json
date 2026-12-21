@@ -35,7 +35,7 @@
         "postcss-selector-parser": "^6.1.5"
     },
     "dependencies": {
-        "@witty-works/editor": "2.9.0-beta.1",
+        "@witty-works/editor": "2.9.0-beta.2",
         "chart.js": "4.6.3",
         "chartjs-plugin-datalabels": "2.2.0",
         "moment": "2.31.0"
