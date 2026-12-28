@@ -12,7 +12,7 @@
 # is reproducible. Dependabot (.github/dependabot.yml) proposes the next digest
 # each week, which is how the base image's security fixes arrive. PHP 8.4:
 # composer.json allows ^8.4, and some locked packages stop at 8.5.
-FROM dunglas/frankenphp:1-php8.4-trixie@sha256:0cc79768c49b8e9a7696cdc7acce50357bb9f8b97bf75bdeedebf9b740b2a39a AS base
+FROM dunglas/frankenphp:1-php8.4-trixie@sha256:51d70a261599592f30930de11aff2621e81853121349b7a0becea105ed46052f AS base
 
 # The extensions the base lacks: pdo_mysql for MariaDB, intl (p3k/emoji-detector
 # and Laravel's number formatting), pcntl so queue:work can enforce job
@@ -49,7 +49,7 @@ RUN composer dump-autoload --no-dev --optimize --no-scripts
 # ---------------------------------------------------------------- assets ---
 # The Vite build. Node only exists in this stage; the image ships the built
 # files in public/build.
-FROM node:24-trixie-slim@sha256:dba4ec110a0d6a2f5c030319586a231e634325e344b80577e25f9cbf303aa6f7 AS assets
+FROM node:24-trixie-slim@sha256:fc3d17e5f2086c620cceb5410af6a7b1e44e6e3079865fbd991101784c896fe6 AS assets
 
 WORKDIR /app
 COPY package.json package-lock.json ./
